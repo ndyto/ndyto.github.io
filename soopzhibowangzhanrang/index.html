@@ -1,0 +1,940 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>soop直播网站_韩国直播平台_互动直播与主播推荐</title>
+<meta name="description" content="soop直播网站品牌官网，聚焦韩国直播平台内容生态，提供互动直播频道、人气主播推荐与观看指南，畅享清晰流畅的实时直播体验。">
+<meta name="keywords" content="soop直播网站,韩国直播平台,互动直播,主播推荐">
+<link rel="canonical" href="https://www.sooplive.example/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<meta property="og:type" content="website">
+<meta property="og:title" content="soop直播网站_韩国直播平台_互动直播与主播推荐">
+<meta property="og:description" content="soop直播网站品牌官网，聚焦韩国直播平台内容生态，提供互动直播频道、人气主播推荐与观看指南。">
+<meta property="og:url" content="https://www.sooplive.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.sooplive.example/#org",
+      "name": "SOOP直播",
+      "url": "https://www.sooplive.example/",
+      "description": "soop直播网站，专注互动直播与韩国直播平台内容生态的品牌官网。",
+      "logo": "https://images.unsplash.com/photo-1611162616475-46b635cb6868?auto=format&fit=crop&w=200&q=70"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.sooplive.example/#site",
+      "url": "https://www.sooplive.example/",
+      "name": "soop直播网站",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.sooplive.example/#org" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "soop直播网站需要安装客户端吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "无需安装客户端，打开浏览器即可直接观看直播，移动端同样支持网页与横屏体验。" }
+        },
+        {
+          "@type": "Question",
+          "name": "观看互动直播时弹幕会延迟吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "弹幕通道与视频流分离传输，通常延迟在秒级，网络波动时会自动降低清晰度保持连贯。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-dark:#3a24c9;
+  --brand-soft:#efeaff;
+  --accent:#ff5b8a;
+  --accent-soft:#ffe8ef;
+  --ink:#141426;
+  --ink-2:#3d3d55;
+  --ink-3:#66667e;
+  --line:#e4e3f2;
+  --bg:#f7f7fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(31,22,90,.08);
+  --shadow-lg:0 18px 46px rgba(31,22,90,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.55vw + .82rem,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit;}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px;}
+::selection{background:var(--brand);color:#fff;}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(14px) saturate(140%);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1.2rem;
+  min-height:64px;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;letter-spacing:.02em;
+  color:var(--brand-dark);flex:none;
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:9px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;margin-left:auto;width:42px;height:42px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink);position:relative;}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);
+}
+.nav-toggle span::before{top:-6px;}
+.nav-toggle span::after{top:6px;}
+.nav{
+  margin-left:auto;display:flex;align-items:center;gap:.35rem;flex-wrap:wrap;
+}
+.nav a{
+  padding:.5rem .78rem;border-radius:10px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark);}
+.nav a.active{background:var(--brand);color:#fff;}
+.btn-cta{
+  background:linear-gradient(135deg,var(--brand),#8b6bff);color:#fff;
+  padding:.62rem 1.15rem;border-radius:12px;font-weight:700;font-size:.9rem;
+  box-shadow:0 8px 20px rgba(91,61,245,.28);transition:transform .2s,box-shadow .2s;
+}
+.btn-cta:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(91,61,245,.36);}
+
+/* ---------- Buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.4rem;border-radius:12px;font-weight:700;font-size:.93rem;
+  transition:transform .18s,background .2s,box-shadow .2s,border-color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(91,61,245,.3);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{border:1px solid var(--line);background:#fff;color:var(--ink-2);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 520px at 82% -10%,#e6ddff 0%,transparent 62%),
+             radial-gradient(900px 420px at 6% 0%,#ffe1ea 0%,transparent 60%),
+             linear-gradient(180deg,#fbfaff,#f4f3fd);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;font-weight:700;
+  color:var(--brand-dark);background:#fff;border:1px solid var(--line);
+  padding:.34rem .8rem;border-radius:999px;margin-bottom:1rem;box-shadow:var(--shadow);
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);animation:pulse 1.8s infinite;}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1);}50%{opacity:.45;transform:scale(.8);}}
+h1{font-size:clamp(1.85rem,4.2vw,3.05rem);line-height:1.22;margin:0 0 1rem;letter-spacing:-.02em;}
+h1 em{font-style:normal;background:linear-gradient(120deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;}
+.hero-lead{font-size:1.02rem;color:var(--ink-3);max-width:52ch;margin:0 0 1.6rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem;}
+.hero-stats{display:flex;gap:clamp(1rem,4vw,2.6rem);flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,2.4vw,1.85rem);color:var(--brand-dark);line-height:1.2;}
+.hero-stats div span{font-size:.82rem;color:var(--ink-3);}
+
+.hero-visual{position:relative;}
+.hero-visual figure{margin:0;border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid #fff;}
+.hero-visual figcaption{
+  position:absolute;left:1rem;bottom:1rem;right:1rem;
+  background:rgba(20,20,38,.72);color:#fff;font-size:.8rem;
+  padding:.6rem .8rem;border-radius:12px;backdrop-filter:blur(8px);
+}
+.live-badge{
+  position:absolute;top:1rem;left:1rem;z-index:2;
+  background:var(--accent);color:#fff;font-size:.74rem;font-weight:800;
+  padding:.28rem .7rem;border-radius:999px;letter-spacing:.06em;
+  box-shadow:0 6px 16px rgba(255,91,138,.4);
+}
+
+/* ---------- Section ---------- */
+section{padding:clamp(2.6rem,5.5vw,4.6rem) 0;}
+.sec-head{max-width:760px;margin:0 auto clamp(1.8rem,4vw,2.8rem);text-align:center;}
+h2{font-size:clamp(1.42rem,2.8vw,2.1rem);margin:0 0 .7rem;line-height:1.3;letter-spacing:-.01em;}
+.sec-head p{margin:0;color:var(--ink-3);font-size:.96rem;}
+h3{font-size:1.06rem;margin:0 0 .45rem;}
+
+/* ---------- Live Feature ---------- */
+.live-layout{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.4rem);align-items:start;}
+.player{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);
+  position:relative;background:#111;
+}
+.player img{width:100%;aspect-ratio:16/9;object-fit:cover;opacity:.92;}
+.player .overlay{
+  position:absolute;inset:auto 0 0 0;padding:1rem 1.1rem;
+  background:linear-gradient(0deg,rgba(9,7,30,.92),rgba(9,7,30,0));
+  color:#fff;display:flex;align-items:center;gap:.8rem;justify-content:space-between;flex-wrap:wrap;
+}
+.player .overlay .t{font-weight:700;font-size:.95rem;}
+.player .overlay .s{font-size:.78rem;color:#c9c6ef;}
+.tag-live{background:var(--accent);padding:.16rem .55rem;border-radius:6px;font-size:.7rem;font-weight:800;}
+.act-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem .9rem;font-size:.84rem;color:var(--ink-2);
+  transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft);}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.act.on.like{background:var(--accent);border-color:var(--accent);}
+.live-list{display:grid;gap:.7rem;}
+.live-item{
+  display:grid;grid-template-columns:64px 1fr auto;gap:.85rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.7rem .85rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.live-item:hover{transform:translateX(4px);box-shadow:var(--shadow);border-color:#cfc9f7;}
+.live-item img{width:64px;height:48px;object-fit:cover;border-radius:9px;}
+.live-item .name{font-weight:700;font-size:.9rem;display:block;}
+.live-item .meta{font-size:.78rem;color:var(--ink-3);}
+.live-item .num{font-size:.8rem;color:var(--brand-dark);font-weight:700;white-space:nowrap;}
+
+/* ---------- Filters ---------- */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.85rem;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(91,61,245,.28);}
+
+.search-row{display:flex;gap:.6rem;max-width:520px;margin:0 auto 1.8rem;}
+.search-row input{
+  flex:1;padding:.72rem 1rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.92rem;color:var(--ink);
+}
+.search-row input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(91,61,245,.12);}
+
+/* ---------- Cards Grid ---------- */
+.grid{display:grid;gap:clamp(1rem,2.2vw,1.4rem);grid-template-columns:repeat(auto-fill,minmax(260px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#d5cefb;}
+.card-img{position:relative;overflow:hidden;}
+.card-img img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .card-img img{transform:scale(1.06);}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body p{margin:0;font-size:.87rem;color:var(--ink-3);}
+.card-meta{display:flex;align-items:center;gap:.5rem;font-size:.78rem;color:var(--ink-3);margin-top:auto;padding-top:.4rem;}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand-dark);font-size:.72rem;font-weight:800;padding:.2rem .6rem;border-radius:8px;
+}
+.card-actions{display:flex;gap:.5rem;padding:0 1.1rem 1.1rem;}
+
+/* ---------- Two column text ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;}
+.split img{border-radius:20px;box-shadow:var(--shadow);width:100%;}
+.split h3{font-size:1.1rem;}
+.split p{color:var(--ink-3);font-size:.94rem;margin:0 0 .9rem;}
+.feat-list{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;}
+.feat-list li{display:flex;gap:.6rem;font-size:.9rem;color:var(--ink-2);}
+.feat-list li::before{
+  content:"";flex:none;width:18px;height:18px;margin-top:.32rem;border-radius:6px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='black'%3E%3Cpath d='M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z'/%3E%3C/svg%3E") center/70% no-repeat;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='black'%3E%3Cpath d='M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z'/%3E%3C/svg%3E") center/70% no-repeat;
+}
+
+/* ---------- News ---------- */
+.news-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;transition:border-color .2s,box-shadow .2s,transform .2s;}
+.news:hover{border-color:#cfc9f7;box-shadow:var(--shadow);transform:translateY(-3px);}
+.news time{font-size:.78rem;color:var(--brand-dark);font-weight:700;}
+.news h3{font-size:1rem;margin:.4rem 0 .45rem;}
+.news p{margin:0;font-size:.88rem;color:var(--ink-3);}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:840px;margin-inline:auto;display:grid;gap:.75rem;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.1rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#cfc9f7;box-shadow:var(--shadow);}
+.faq summary{
+  cursor:pointer;padding:.9rem 0;font-weight:700;font-size:.95rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{
+  content:"+";font-size:1.25rem;color:var(--brand);font-weight:400;transition:transform .25s;flex:none;
+}
+.faq details[open] summary::after{transform:rotate(45deg);}
+.faq p{margin:0 0 1rem;font-size:.9rem;color:var(--ink-3);}
+
+/* ---------- CTA ---------- */
+.cta-band{
+  background:linear-gradient(135deg,#3a24c9,#7b5cff 55%,#ff5b8a);
+  color:#fff;border-radius:26px;padding:clamp(1.9rem,4.5vw,3.2rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 24px 60px rgba(58,36,201,.28);
+}
+.cta-band h2{margin:0 0 .7rem;}
+.cta-band p{margin:0;color:rgba(255,255,255,.86);font-size:.95rem;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1;min-width:180px;padding:.78rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.16);color:#fff;font-size:.92rem;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.7);}
+.cta-form input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.24);}
+.cta-form button{background:#fff;color:var(--brand-dark);}
+.cta-form button:hover{background:#f0ecff;}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#141426;color:#c3c2dc;padding:clamp(2.4rem,5vw,3.6rem) 0 1.6rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(1.4rem,3vw,2.4rem);padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.1);}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.86rem;margin:0 0 .7rem;color:#9c9ab8;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;}
+.site-footer a{font-size:.86rem;color:#9c9ab8;transition:color .2s;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:1.4rem;font-size:.8rem;color:#82809e;}
+
+/* ---------- Back to top ---------- */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:14px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;box-shadow:0 10px 26px rgba(91,61,245,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s;font-size:1.05rem;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0);}
+#toTop:hover{background:var(--brand-dark);}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,16px);
+  background:#141426;color:#fff;padding:.65rem 1.15rem;border-radius:12px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:all .28s;z-index:99;
+  box-shadow:0 14px 34px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .live-layout{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.7rem 4vw 1.1rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .9rem;}
+  .header-cta{display:none;}
+  .hero{padding-top:1.8rem;}
+  .hero-stats{gap:1.4rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .live-item{grid-template-columns:52px 1fr;grid-template-areas:"img name" "img meta";}
+  .live-item img{width:52px;height:52px;}
+  .live-item .num{display:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="soop直播网站首页">
+      <span class="dot" aria-hidden="true">S</span>soop直播网站
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开或关闭导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#live" class="active">直播大厅</a>
+      <a href="#channels">频道推荐</a>
+      <a href="#guide">观看指南</a>
+      <a href="#news">平台资讯</a>
+      <a href="#faq">常见问题</a>
+      <a class="btn-cta header-cta" href="#join">开始观看</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>实时开播 · 精彩不间断</span>
+        <h1 id="heroTitle">soop直播网站：让每一次<em>互动直播</em>都值得等待</h1>
+        <p class="hero-lead">作为深耕韩国直播平台生态的在线直播站点，soop直播网站汇聚音乐、游戏、舞蹈、生活与虚拟主播等多元内容，用清晰的画质、低延迟的弹幕和贴心的观看体验，把观众的每一次到来变成真正的陪伴。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#live">进入直播大厅</a>
+          <a class="btn btn-ghost" href="#channels">查看主播推荐</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2 800+</strong><span>日均在线开播频道</span></div>
+          <div><strong>46 万</strong><span>月活跃观看用户</span></div>
+          <div><strong>99.6%</strong><span>播放稳定性</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <span class="live-badge">LIVE</span>
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=900&q=70" alt="主播在soop直播网站进行实时互动直播的画面" width="900" height="600" loading="eager">
+          <figcaption>夜间黄金档正在开播：音乐现场与粉丝实时互动</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live lobby -->
+  <section id="live" aria-labelledby="liveTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="liveTitle">直播大厅：此刻正在发生的互动直播</h2>
+        <p>从开播提醒到弹幕互动，soop直播网站把观众与主播连接在同一时间线上，点击即可进入直播间参与话题。</p>
+      </div>
+      <div class="live-layout">
+        <div>
+          <div class="player">
+            <img src="https://images.unsplash.com/photo-1593697821252-0c9137d9fc45?auto=format&fit=crop&w=1000&q=70" alt="人气主播在soop直播网站直播唱歌与观众互动" width="1000" height="562" loading="lazy">
+            <div class="overlay">
+              <div>
+                <span class="tag-live">直播中</span>
+                <span class="t" style="margin-left:.5rem;">深夜歌单 · 听众点歌专场</span>
+                <div class="s">主播 允夏 · 在线 12.4 万 · 互动直播进行中</div>
+              </div>
+              <button class="btn btn-primary" type="button" data-enter="1">进入直播间</button>
+            </div>
+          </div>
+          <div class="act-row">
+            <button class="act like" type="button" data-like aria-pressed="false">♥ 点赞 <span class="num">3 268</span></button>
+            <button class="act" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+            <button class="act" type="button" data-copy>复制直播间链接</button>
+            <button class="act" type="button" data-share>分享给好友</button>
+          </div>
+        </div>
+        <div class="live-list" aria-label="热门直播频道列表">
+          <div class="live-item">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=160&q=70" alt="游戏主播正在soop直播网站进行竞技游戏直播" width="160" height="120" loading="lazy">
+            <div><span class="name">竞技夜战 · 排位冲刺</span><span class="meta">游戏分区 · 主播 泰宇</span></div>
+            <div class="num">8.9 万</div>
+          </div>
+          <div class="live-item">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=160&q=70" alt="韩国舞蹈主播在soop直播网站展示编舞教学" width="160" height="120" loading="lazy">
+            <div><span class="name">编舞课堂 · 新人跟跳</span><span class="meta">舞蹈分区 · 主播 素妍</span></div>
+            <div class="num">6.2 万</div>
+          </div>
+          <div class="live-item">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=160&q=70" alt="虚拟主播在soop直播网站使用虚拟形象与观众聊天" width="160" height="120" loading="lazy">
+            <div><span class="name">虚拟形象闲聊台</span><span class="meta">虚拟主播 · 主播 露娜</span></div>
+            <div class="num">5.4 万</div>
+          </div>
+          <div class="live-item">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=160&q=70" alt="户外主播在soop直播网站进行城市夜游直播" width="160" height="120" loading="lazy">
+            <div><span class="name">城市夜游 · 街头漫步</span><span class="meta">生活分区 · 主播 志浩</span></div>
+            <div class="num">4.1 万</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Channels -->
+  <section id="channels" aria-labelledby="channelsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="channelsTitle">主播推荐：按兴趣找到你的直播频道</h2>
+        <p>使用标签筛选与关键词搜索，在soop直播网站快速定位喜欢的内容分区与主播风格。</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="内容分区筛选">
+        <button class="chip active" role="tab" aria-selected="true" data-filter="all">全部</button>
+        <button class="chip" role="tab" aria-selected="false" data-filter="music">音乐现场</button>
+        <button class="chip" role="tab" aria-selected="false" data-filter="game">游戏竞技</button>
+        <button class="chip" role="tab" aria-selected="false" data-filter="dance">舞蹈才艺</button>
+        <button class="chip" role="tab" aria-selected="false" data-filter="life">生活陪伴</button>
+        <button class="chip" role="tab" aria-selected="false" data-filter="vtuber">虚拟主播</button>
+      </div>
+
+      <div class="search-row">
+        <input id="channelSearch" type="search" placeholder="搜索主播或分区，例如：歌单、排位、编舞" aria-label="搜索主播或直播分区">
+        <button class="btn btn-primary" type="button" id="searchBtn">搜索</button>
+      </div>
+
+      <div class="grid" id="channelGrid">
+        <article class="card" data-cat="music" data-key="深夜歌单 允夏 音乐现场 点歌">
+          <div class="card-img">
+            <span class="badge">音乐现场</span>
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=70" alt="音乐主播允夏在soop直播网站进行深夜歌单直播" width="600" height="375" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>深夜歌单 · 允夏</h3>
+            <p>以细腻声线和即兴点歌著称，每周三至周六开播，直播中会朗读听众留言并现场清唱。</p>
+            <div class="card-meta">在线 12.4 万 · 互动评分 9.6</div>
+          </div>
+          <div class="card-actions">
+            <button class="act" type="button" data-fav-small aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="game" data-key="竞技夜战 泰宇 排位 游戏 竞技">
+          <div class="card-img">
+            <span class="badge">游戏竞技</span>
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=600&q=70" alt="游戏主播泰宇在soop直播网站进行排位竞技直播" width="600" height="375" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>竞技夜战 · 泰宇</h3>
+            <p>擅长战术讲解与复盘，直播间支持多人观战弹幕，适合想提升操作与意识的观众。</p>
+            <div class="card-meta">在线 8.9 万 · 互动评分 9.3</div>
+          </div>
+          <div class="card-actions">
+            <button class="act" type="button" data-fav-small aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dance" data-key="编舞课堂 素妍 舞蹈 才艺 教学">
+          <div class="card-img">
+            <span class="badge">舞蹈才艺</span>
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=70" alt="舞蹈主播素妍在soop直播网站演示编舞教学" width="600" height="375" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>编舞课堂 · 素妍</h3>
+            <p>分解教学流行舞段，镜头切换多角度，直播间可回看慢放片段，适合零基础跟练。</p>
+            <div class="card-meta">在线 6.2 万 · 互动评分 9.1</div>
+          </div>
+          <div class="card-actions">
+            <button class="act" type="button" data-fav-small aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-key="城市夜游 志浩 生活 陪伴 户外">
+          <div class="card-img">
+            <span class="badge">生活陪伴</span>
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=600&q=70" alt="户外主播志浩在soop直播网站直播城市夜游" width="600" height="375" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>城市夜游 · 志浩</h3>
+            <p>边走边聊的城市漫游直播，观众可以通过弹幕投票决定下一站路线，参与感很强。</p>
+            <div class="card-meta">在线 4.1 万 · 互动评分 8.9</div>
+          </div>
+          <div class="card-actions">
+            <button class="act" type="button" data-fav-small aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="vtuber" data-key="虚拟形象 露娜 虚拟主播 闲聊">
+          <div class="card-img">
+            <span class="badge">虚拟主播</span>
+            <img src="https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=600&q=70" alt="虚拟主播露娜在soop直播网站使用虚拟形象直播" width="600" height="375" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>虚拟形象闲聊台 · 露娜</h3>
+            <p>以清晰的虚拟形象呈现，擅长声音演绎与剧情向互动，深夜档话题轻松治愈。</p>
+            <div class="card-meta">在线 5.4 万 · 互动评分 9.0</div>
+          </div>
+          <div class="card-actions">
+            <button class="act" type="button" data-fav-small aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="music" data-key="木吉他 弹唱 民谣 音乐现场">
+          <div class="card-img">
+            <span class="badge">音乐现场</span>
+            <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=600&q=70" alt="民谣弹唱主播在soop直播网站进行木吉他直播" width="600" height="375" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>木吉他弹唱 · 河允</h3>
+            <p>每周固定更新原创新曲，直播中会讲解和弦与编配思路，适合喜欢民谣的观众。</p>
+            <div class="card-meta">在线 3.7 万 · 互动评分 8.8</div>
+          </div>
+          <div class="card-actions">
+            <button class="act" type="button" data-fav-small aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <p id="noResult" style="display:none;text-align:center;color:var(--ink-3);margin-top:1.6rem;">
+        没有找到匹配的频道，试试其他关键词，例如「音乐」「游戏」或主播名字。
+      </p>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="guideTitle">观看指南：在soop直播网站获得更好体验</h2>
+        <p>从进入直播间到发弹幕、收藏频道、回看片段的完整流程说明，让新观众快速上手。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="观众使用电脑在soop直播网站观看并互动直播的界面场景" width="800" height="560" loading="lazy">
+        <div>
+          <h3>三步进入互动直播</h3>
+          <p>soop直播网站不需要额外安装客户端，浏览器打开即可直接观看。首页直播大厅展示当前在线频道，点击卡片或播放器即可进入对应直播间。</p>
+          <ul class="feat-list">
+            <li>通过标签筛选定位分区，搜索框支持主播名与关键词检索。</li>
+            <li>直播间内可发送弹幕、点亮爱心、收藏频道，状态会即时保存。</li>
+            <li>网络波动时画质自动适配，横屏或全屏观看自由切换。</li>
+            <li>错过的内容可在频道页查看近期回放片段与开播提醒设置。</li>
+          </ul>
+          <p style="margin-top:1rem;">为提升韩国直播平台的观看体验，我们持续优化播放器首帧加载速度与弹幕通道，确保晚间高峰时段依然流畅稳定。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="newsTitle">平台资讯：直播生态与主播动态</h2>
+        <p>关注soop直播网站的最新活动、分区更新与主播推荐榜单，把握每周内容节奏。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>冬季音乐季开启，十二位声乐主播轮番主场</h3>
+          <p>soop直播网站将于十二月启动冬季音乐季，每晚黄金档安排一位声乐主播担任主场，观众可通过弹幕点歌参与节目单编排。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-21">2026年11月21日</time>
+          <h3>虚拟主播分区新增互动剧场模式</h3>
+          <p>新的剧场模式支持多角色同框与场景切换，虚拟主播可用更丰富的画面呈现剧情向互动直播，观众可投票选择剧情分支。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-14">2026年11月14日</time>
+          <h3>移动端观看体验优化：横屏排版与手势切换</h3>
+          <p>针对移动端，soop直播网站重新设计了横屏直播间的信息布局，弹幕区域与互动按钮位置更符合拇指操作习惯。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-06">2026年11月6日</time>
+          <h3>游戏分区推出团队观战与战术复盘</h3>
+          <p>游戏主播可开启多人观战视角并上传复盘时间点，观众在回看片段时能够直接跳转关键回合，提升互动直播的讨论质量。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-29">2026年10月29日</time>
+          <h3>新人主播扶持计划公布首期名单</h3>
+          <p>首期入选的新人主播将获得首页推荐位与直播工具培训，内容覆盖音乐、舞蹈与生活陪伴三个分区。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-18">2026年10月18日</time>
+          <h3>播放稳定性提升，晚高峰卡顿率下降明显</h3>
+          <p>通过新增边缘节点与自适应码率策略，soop直播网站在晚间高峰时段的播放中断率较上一季度有明显下降。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于账号、观看、互动与内容分区的集中解答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>soop直播网站需要安装客户端吗？</summary>
+          <p>不需要。打开浏览器输入站点地址即可进入直播大厅，移动端同样支持网页观看，横屏时直播间布局会自动适配屏幕宽度。</p>
+        </details>
+        <details>
+          <summary>观看互动直播时弹幕会延迟吗？</summary>
+          <p>弹幕通道与视频流分开传输，正常网络下延迟保持在秒级。若线路波动，播放器会先降低清晰度以维持连贯，随后自动恢复。</p>
+        </details>
+        <details>
+          <summary>如何收藏喜欢的主播频道？</summary>
+          <p>在直播间或频道卡片上点击「收藏」即可，按钮状态会切换为已收藏，并在频道列表中保留标记，方便下次快速找到。</p>
+        </details>
+        <details>
+          <summary>直播画质可以手动选择吗？</summary>
+          <p>可以。播放器默认自动适配清晰度，也可手动在标清、高清与超清之间切换。建议宽带观看选择超清，移动网络选择高清。</p>
+        </details>
+        <details>
+          <summary>错过直播后还能看到内容吗？</summary>
+          <p>部分频道支持回看近期直播片段，主播可在后台开启回放保留。观众也可以在频道页设置开播提醒，避免再次错过。</p>
+        </details>
+        <details>
+          <summary>如何联系平台处理内容问题？</summary>
+          <p>页面底部的联系方式可用于反馈直播内容与账号问题。提交时请说明频道名称与大致时间，便于我们快速核查与答复。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">加入soop直播网站，开启你的互动直播之旅</h2>
+          <p>无论是想看喜欢的主播，还是想成为被关注的主播，订阅开播预告都能第一时间收到提醒。我们每周整理热门互动直播清单，直接送达你的邮箱。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入邮箱，接收开播提醒" aria-label="订阅开播提醒的邮箱">
+          <button class="btn" type="submit">订阅提醒</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>soop直播网站</h4>
+        <p>专注互动直播内容生态的在线直播站点，覆盖音乐现场、游戏竞技、舞蹈才艺、生活陪伴与虚拟主播等分区，为观众提供清晰、稳定的观看体验。</p>
+        <p>韩国直播平台内容与主播推荐，就在soop直播网站。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#live">直播大厅</a></li>
+          <li><a href="#channels">主播推荐</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#news">平台资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分区</h4>
+        <ul>
+          <li><a href="#channels">音乐现场</a></li>
+          <li><a href="#channels">游戏竞技</a></li>
+          <li><a href="#channels">舞蹈才艺</a></li>
+          <li><a href="#channels">虚拟主播</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与联系</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">开播提醒订阅</a></li>
+          <li><a href="#guide">观看体验说明</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 soop直播网站 保留所有权利</span>
+      <span>互动直播 · 韩国直播平台 · 主播推荐</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        navLinks.forEach(function(a){
+          a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id);
+        });
+      }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  sections.forEach(function(s){ obs.observe(s); });
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    var numEl = btn.querySelector('.num');
+    var base = parseInt(numEl.textContent.replace(/\s/g,''), 10) || 0;
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      btn.classList.toggle('on', liked);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = (liked ? base + 1 : base).toLocaleString('en-US').replace(/,/g,' ');
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏（大按钮 + 卡片按钮） */
+  document.querySelectorAll('[data-fav],[data-fav-small]').forEach(function(btn){
+    var on = false;
+    btn.addEventListener('click', function(){
+      on = !on;
+      btn.classList.toggle('on', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : (btn.hasAttribute('data-fav') ? '☆ 收藏' : '☆ 收藏');
+      showToast(on ? '已加入收藏，可在频道列表查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#live';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('直播间链接已复制到剪贴板');
+        }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('直播间链接：' + url);
+      }
+    });
+  });
+
+  /* 分享 */
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({ title: document.title, url: location.href })
+          .then(function(){ showToast('分享成功'); })
+          .catch(function(){ showToast('已生成分享链接，可复制给好友'); });
+      } else {
+        showToast('已生成分享提示，可复制链接发送给好友');
+      }
+    });
+  });
+
+  /* 进入直播间 */
+  document.querySelectorAll('[data-enter]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast('正在载入直播间，请稍候…');
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#channelGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('channelSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var text = (card.textContent + ' ' + card.getAttribute('data-key')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    var kw = searchInput.value.trim();
+    showToast(kw ? '已按「' + kw + '」筛选直播频道' : '已显示全部分区频道');
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(v)){
+      showToast('请输入有效的邮箱地址');
+      subEmail.focus();
+      return;
+    }
+    showToast('订阅成功，开播提醒将发送至 ' + v);
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
